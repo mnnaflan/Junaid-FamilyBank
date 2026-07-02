@@ -95,14 +95,14 @@ export default function Dashboard() {
 
                 <MonthlyChart contributions={contributions} expenses={expenses} />
 
-                {unpaidMembers.length > 0 && (
+                {/* {unpaidMembers.length > 0 && (
                   <div className="mb-8 border-l-4 border-gold bg-gold/10 px-4 py-3 rounded-sm">
                     <p className="font-body text-sm text-charcoal">
                       <span className="font-semibold">Not yet paid this month:</span>{' '}
                       {unpaidMembers.map((m) => m.full_name).join(', ')}
                     </p>
                   </div>
-                )}
+                )} */}
 
                 <ContributionsTable contributions={contributions} currency={currency} />
                 <ExpensesTable expenses={expenses} currency={currency} />
